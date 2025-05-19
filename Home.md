@@ -7,3 +7,15 @@
 
 Note: 
 - PHP 8.4+ compatibility was added in 3.1
+
+
+
+### Use in CakePHP
+
+CakePHP uses Chronos under the hood for Date(Time) handling
+
+| CakePHP version | Chronos version |
+| --- | --- | 
+| 3.x **EOL** | 1.x | 
+| 4.x | 2.x | 
+| 5.x | 3.x | 
